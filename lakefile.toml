@@ -1,0 +1,11 @@
+name = "conj1"
+version = "0.1.0"
+defaultTargets = ["PuncturedFlip"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
+
+[[lean_lib]]
+name = "PuncturedFlip"
